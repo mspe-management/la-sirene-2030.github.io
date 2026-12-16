@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annuaire des contacts — La Sirène 2030</title>
+<meta name="description" content="Tous les contacts proposés par thème : fournisseurs, interlocuteurs et exemples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@200;400;600;700&family=Archivo+Black&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><span></span></span>
+      <span class="brand-text">LA SIRÈNE 2030<small>Pistes RSE pour l'extension</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="mixite.html">Mixité</a>
+      <a href="nourriture.html">Nourriture</a>
+      <a href="biodiversite.html">Biodiversité</a>
+      <a href="climat.html">Climat</a>
+      <a href="dechets.html">Déchets</a>
+      <a href="mobilite.html">Mobilité</a>
+      <a href="charte.html">Charte</a>
+      <a href="contacts.html" aria-current="page">Contacts</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="charte-hero" style="background:var(--ink);color:var(--cream)">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--yellow)">Annuaire</span>
+      <h1 style="color:var(--yellow)">Qui contacter ?</h1>
+      <p class="lead">Tous les contacts réunis par les groupes du Master Sciences pour l’Environnement, parcours Management Environnemental, de l’IAE La Rochelle, filtrables par thème. Coordonnées relevées dans des documents publics : à vérifier avant tout envoi.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:40px">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Filtrer par thème"></div>
+      <input class="search" type="search" placeholder="Rechercher une structure, une ville…" aria-label="Rechercher un contact">
+      <p class="source" data-count></p>
+      <div class="contacts" data-all></div>
+    </div>
+  </section>
+</main>
+<div class="footer-band"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>La Sirène 2030</h4>
+        <p>Site de restitution d'un projet étudiant : des pistes RSE proposées à La Sirène, Espace Musiques Actuelles de l'Agglomération de La Rochelle, dans la perspective de son extension.</p>
+        <p><b style="color:#fff">Master Sciences pour l’Environnement</b><br>parcours Management Environnemental<br>IAE La Rochelle</p>
+      </div>
+      <div>
+        <h4>Les thèmes</h4>
+        <ul>
+          <li><a href="mixite.html">Mixité &amp; inclusion</a></li>
+          <li><a href="nourriture.html">Nourriture</a></li>
+          <li><a href="biodiversite.html">Biodiversité</a></li>
+          <li><a href="climat.html">Adaptation climatique</a></li>
+          <li><a href="dechets.html">Déchets</a></li>
+          <li><a href="mobilite.html">Mobilité</a></li>
+          <li><a href="charte.html">La charte</a></li>
+          <li><a href="contacts.html">Annuaire des contacts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <ul>
+          <li>Rapport d'activités 2025 de La Sirène</li>
+          <li>Planches du projet « La Sirène et le Porte Containers — Cité des Musiques Actuelles »</li>
+          <li><a href="https://la-sirene.fr" target="_blank" rel="noopener">la-sirene.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">Projet pédagogique du Master Sciences pour l’Environnement, parcours Management Environnemental, de l’IAE La Rochelle — ce site n'est pas le site officiel de La Sirène. Visuels de l'extension : planches du concours, reproduits à titre d'illustration.</div>
+  </div>
+</footer>
+<script src="contacts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
